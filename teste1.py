@@ -49,7 +49,7 @@ class Aluno(Pessoa):
         print("Tenho", self.idade, "anos") 
 
 aluno1 = Aluno("Dudinha", 25)
-aluno2 = Aluno()
+aluno2 = Aluno("Isaac", 16)
 
 
 
@@ -59,5 +59,4 @@ pessoa2 = Pessoa("Isaac", 16)
 pessoa2.isaac("Bom", "Medio", "Medio", "Bom", "Bom", "Iniciante", "Medio")
 
 aluno2.apresentar()
-
 
